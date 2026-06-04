@@ -1,0 +1,28 @@
+#titulo{
+    color: yellow;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+#subtitulos{
+    color: chartreuse;
+    font-family: monospace;
+}
+
+#boton{
+    background-color: yellow;
+    color: rgb(0, 0, 0);
+}
+
+#resultado{
+    color: rgb(233, 0, 175);
+    font-family: monospace;
+}
+#resultado1{
+    color: rgb(233, 0, 175);
+    font-family: monospace;
+}
+#resultado2{
+    color: rgb(233, 0, 175);
+    font-family: monospace;
+}
